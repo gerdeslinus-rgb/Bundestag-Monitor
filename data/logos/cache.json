@@ -137,7 +137,7 @@
  },
  "Bundesverband der Deutschen Industrie e.V.": {
   "pfad": null,
-  "stand": 739885
+  "stand": 739958
  },
  "EnBW Energie Baden-Württemberg AG": {
   "datei": "EnBW Logo 2022.svg",
@@ -190,5 +190,13 @@
  "Brost-Stiftung": {
   "pfad": null,
   "stand": 739888
+ },
+ "Deutsche Bahn": {
+  "datei": "Deutsche Bahn AG-Logo.svg",
+  "pfad": "deutsche-bahn-ag-logo.svg",
+  "lizenz": "Public domain",
+  "autor": "™/®Deutsche Bahn AG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Deutsche_Bahn_AG-Logo.svg",
+  "stand": 739958
  }
 }
